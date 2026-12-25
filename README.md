@@ -3,6 +3,11 @@
 A local-first business analytics workspace that converts CSV and Excel datasets into computed metrics, interactive visualizations, and optional AI interpretations in Arabic or English.
 
 **Author:** Rakan Ibrahim · [GitHub](https://github.com/RKO00)
+## Dashboard Preview
+
+<img width="1891" height="907" alt="لقطة شاشة 2026-12-26 004148" src="https://github.com/user-attachments/assets/8ec234f9-01a2-48fa-b142-238d06b7e353" />
+
+<img width="1890" height="902" alt="لقطة شاشة 2026-12-26 004307" src="https://github.com/user-attachments/assets/913c7fe9-55c2-4c81-bb07-88ec7c3be35d" />
 
 ## Features
 
