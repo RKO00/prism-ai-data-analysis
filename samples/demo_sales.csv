@@ -1,0 +1,361 @@
+Order_Date,Region,Category,Channel,Units,Revenue_SAR,Cost_SAR
+2025-01-26,Jeddah,Electronics,Online,12,4708.9,3605.26
+2025-01-14,Makkah,Office,Retail,13,1444.41,803.24
+2025-01-10,Jeddah,Electronics,Retail,14,5000.38,3410.55
+2025-01-20,Makkah,Office,Online,2,214.15,138.4
+2025-01-12,Jeddah,Electronics,Online,1,413.6,288.19
+2025-01-06,Riyadh,Electronics,Online,11,4224.69,2965.76
+2025-01-10,Riyadh,Office,Online,8,798.99,471.97
+2025-01-20,Riyadh,Accessories,Online,5,268.18,168.87
+2025-01-03,Jeddah,Electronics,Retail,9,3716.08,2535.99
+2025-01-05,Dammam,Office,Online,1,89.84,59.69
+2025-01-06,Riyadh,Office,Retail,16,1409.58,780.99
+2025-01-18,Jeddah,Home & Living,Online,14,2169.99,1322.25
+2025-01-13,Jeddah,Electronics,Retail,8,3385.13,2028.01
+2025-01-27,Riyadh,Electronics,Online,10,3543.91,2467.05
+2025-01-02,Makkah,Office,Online,9,988.73,692.01
+2025-01-28,Dammam,Electronics,Online,9,3655.75,2138.91
+2025-01-27,Makkah,Home & Living,Retail,11,1872.82,1425.85
+2025-01-03,Dammam,Electronics,Retail,12,4765.99,3197.17
+2025-01-02,Riyadh,Electronics,Retail,10,4130.81,2296.21
+2025-01-03,Jeddah,Office,Retail,15,1528.57,1077.28
+2025-01-07,Riyadh,Home & Living,Online,12,1903.02,1064.84
+2025-01-20,Dammam,Electronics,Online,6,2650.47,1560.07
+2025-01-12,Riyadh,Electronics,Online,1,443.52,335.71
+2025-01-03,Riyadh,Office,Online,16,1703.61,1290.56
+2025-01-19,Riyadh,Accessories,Online,8,470.99,294.11
+2025-01-19,Makkah,Office,Online,6,646.27,410.4
+2025-01-15,Riyadh,Electronics,Retail,5,1870.18,1145.78
+2025-01-23,Riyadh,Electronics,Online,5,2033.57,1188.24
+2025-01-05,Makkah,Office,Retail,6,633.49,452.96
+2025-01-21,Jeddah,Electronics,Online,5,1771.61,1181.84
+2025-02-10,Dammam,Home & Living,Retail,8,1240.72,891.75
+2025-02-20,Makkah,Accessories,Online,16,978.35,646.49
+2025-02-12,Riyadh,Office,Online,16,1776.4,1159.29
+2025-02-28,Jeddah,Home & Living,Retail,16,2762.21,1686.38
+2025-02-28,Riyadh,Accessories,Retail,8,493.38,337.41
+2025-02-17,Makkah,Home & Living,Online,10,1401.25,1069.65
+2025-02-28,Jeddah,Electronics,Online,10,4457.26,2361.96
+2025-02-27,Dammam,Home & Living,Retail,2,318.73,195.63
+2025-02-26,Jeddah,Home & Living,Retail,3,455.65,289.83
+2025-02-17,Dammam,Accessories,Retail,12,728.65,518.29
+2025-02-25,Riyadh,Accessories,Retail,14,916.42,646.24
+2025-02-18,Dammam,Electronics,Retail,5,2172.98,1565.47
+2025-02-24,Jeddah,Home & Living,Online,1,143.29,102.95
+2025-02-03,Jeddah,Home & Living,Retail,7,1081.81,604.08
+2025-02-06,Makkah,Accessories,Retail,6,310.78,212.72
+2025-02-04,Dammam,Accessories,Online,10,540.4,356.19
+2025-02-04,Makkah,Home & Living,Online,13,1961.16,1137.3
+2025-02-11,Jeddah,Electronics,Online,10,4553.57,3267.18
+2025-02-11,Riyadh,Electronics,Retail,10,3795.63,2894.83
+2025-02-08,Riyadh,Home & Living,Online,15,2096.79,1130.84
+2025-02-12,Dammam,Office,Retail,2,216.27,143.09
+2025-02-24,Makkah,Office,Retail,14,1435.56,933.33
+2025-02-04,Makkah,Accessories,Retail,9,500.66,281.09
+2025-02-10,Riyadh,Accessories,Online,15,845.03,539.73
+2025-02-25,Jeddah,Office,Retail,1,97.38,73.25
+2025-02-20,Dammam,Accessories,Retail,1,54.18,32.01
+2025-02-18,Makkah,Accessories,Retail,8,492.32,300.21
+2025-02-14,Makkah,Electronics,Retail,3,1116.66,793.13
+2025-02-11,Dammam,Office,Retail,11,1138.34,818.04
+2025-02-04,Makkah,Electronics,Retail,5,2179.13,1264.44
+2025-03-19,Makkah,Home & Living,Online,6,983.46,572.27
+2025-03-11,Makkah,Office,Online,7,714.9,458.79
+2025-03-21,Dammam,Home & Living,Retail,6,967.5,552.73
+2025-03-12,Dammam,Home & Living,Retail,9,1499.42,875.53
+2025-03-21,Dammam,Electronics,Online,15,6543.12,4155.68
+2025-03-28,Jeddah,Office,Online,14,1357.34,947.89
+2025-03-17,Riyadh,Office,Online,2,187.66,112.89
+2025-03-26,Makkah,Home & Living,Retail,3,519.85,318.23
+2025-03-19,Makkah,Home & Living,Online,1,163.17,98.53
+2025-03-23,Makkah,Electronics,Retail,13,5511.46,3356.35
+2025-03-02,Dammam,Office,Retail,3,338.0,218.09
+2025-03-23,Jeddah,Home & Living,Online,13,1974.23,1258.18
+2025-03-17,Makkah,Accessories,Retail,13,873.84,526.16
+2025-03-25,Dammam,Accessories,Online,14,869.36,456.44
+2025-03-08,Dammam,Office,Retail,3,276.79,165.41
+2025-03-07,Makkah,Electronics,Online,3,1171.45,712.87
+2025-03-07,Jeddah,Home & Living,Retail,14,2185.69,1288.74
+2025-03-06,Dammam,Accessories,Retail,4,237.64,130.6
+2025-03-28,Riyadh,Accessories,Online,5,282.43,183.59
+2025-03-06,Jeddah,Office,Online,14,1310.61,965.32
+2025-03-16,Riyadh,Accessories,Online,15,822.24,469.38
+2025-03-08,Makkah,Home & Living,Retail,1,166.51,92.9
+2025-03-17,Makkah,Accessories,Retail,14,873.97,557.65
+2025-03-18,Makkah,Office,Online,6,577.9,351.15
+2025-03-21,Riyadh,Electronics,Retail,16,6658.36,4442.46
+2025-03-04,Riyadh,Home & Living,Retail,13,2102.96,1268.37
+2025-03-07,Makkah,Electronics,Online,6,2707.58,1981.51
+2025-03-04,Jeddah,Office,Online,6,693.15,532.7
+2025-03-14,Jeddah,Electronics,Online,8,3098.5,2171.32
+2025-03-15,Jeddah,Accessories,Retail,7,471.84,275.86
+2025-04-13,Makkah,Electronics,Online,11,4494.44,3360.07
+2025-04-10,Makkah,Home & Living,Retail,14,2220.3,1417.62
+2025-04-11,Dammam,Electronics,Retail,10,4409.36,3362.25
+2025-04-03,Makkah,Home & Living,Retail,10,1686.1,1291.93
+2025-04-01,Makkah,Electronics,Online,16,5992.62,3619.96
+2025-04-01,Makkah,Electronics,Retail,15,6263.38,3403.82
+2025-04-05,Makkah,Electronics,Retail,6,2789.6,1731.87
+2025-04-12,Dammam,Accessories,Retail,11,673.57,504.79
+2025-04-02,Dammam,Office,Online,1,101.17,76.68
+2025-04-06,Makkah,Accessories,Retail,6,370.95,272.2
+2025-04-06,Jeddah,Accessories,Retail,8,500.55,298.97
+2025-04-17,Dammam,Office,Retail,10,1030.81,649.74
+2025-04-24,Riyadh,Home & Living,Retail,4,587.47,329.93
+2025-04-09,Jeddah,Office,Retail,11,1118.34,781.63
+2025-04-16,Makkah,Accessories,Retail,3,182.8,108.24
+2025-04-03,Dammam,Office,Online,7,704.93,489.73
+2025-04-09,Jeddah,Accessories,Retail,13,866.64,525.98
+2025-04-28,Makkah,Electronics,Retail,6,2433.41,1273.62
+2025-04-19,Riyadh,Electronics,Online,10,4243.39,2386.44
+2025-04-14,Riyadh,Office,Retail,15,1425.54,812.24
+2025-04-28,Dammam,Office,Online,3,290.58,165.19
+2025-04-04,Riyadh,Electronics,Online,7,3053.34,1739.71
+2025-04-28,Jeddah,Electronics,Online,7,3041.22,1700.81
+2025-04-02,Makkah,Accessories,Online,1,64.1,45.14
+2025-04-05,Jeddah,Home & Living,Retail,12,2082.32,1387.81
+2025-04-18,Jeddah,Office,Retail,4,381.75,247.07
+2025-04-06,Jeddah,Accessories,Retail,1,60.58,39.31
+2025-04-24,Makkah,Accessories,Online,11,612.36,418.79
+2025-04-26,Riyadh,Office,Online,14,1405.46,1041.99
+2025-04-11,Dammam,Home & Living,Retail,7,1012.38,763.67
+2025-05-16,Jeddah,Home & Living,Online,13,2200.78,1461.0
+2025-05-11,Riyadh,Electronics,Retail,16,6720.54,3770.1
+2025-05-16,Dammam,Home & Living,Online,7,1246.63,685.04
+2025-05-25,Makkah,Home & Living,Retail,11,1613.86,1016.35
+2025-05-08,Riyadh,Accessories,Retail,6,345.25,182.01
+2025-05-12,Makkah,Office,Online,7,823.74,537.54
+2025-05-20,Makkah,Electronics,Retail,6,2581.02,1755.17
+2025-05-11,Makkah,Office,Retail,10,1203.74,712.38
+2025-05-20,Jeddah,Accessories,Online,9,615.19,418.93
+2025-05-08,Dammam,Office,Online,6,589.88,307.68
+2025-05-26,Riyadh,Accessories,Retail,4,220.86,143.85
+2025-05-05,Dammam,Office,Retail,10,972.47,692.37
+2025-05-23,Makkah,Office,Retail,14,1504.84,942.94
+2025-05-19,Dammam,Accessories,Retail,10,597.89,401.64
+2025-05-09,Jeddah,Office,Online,7,692.32,409.21
+2025-05-22,Riyadh,Electronics,Online,14,6096.41,4028.12
+2025-05-05,Jeddah,Home & Living,Online,6,898.14,613.16
+2025-05-06,Riyadh,Office,Retail,13,1270.15,841.96
+2025-05-04,Makkah,Electronics,Online,3,1299.69,984.06
+2025-05-17,Makkah,Office,Online,6,623.48,461.07
+2025-05-15,Jeddah,Electronics,Online,14,6817.14,3892.95
+2025-05-20,Jeddah,Electronics,Retail,14,5638.55,3861.1
+2025-05-14,Dammam,Accessories,Online,13,729.51,546.83
+2025-05-14,Dammam,Home & Living,Retail,11,1907.2,1359.85
+2025-05-03,Riyadh,Home & Living,Retail,14,2310.23,1760.21
+2025-05-06,Riyadh,Accessories,Online,15,969.81,610.3
+2025-05-25,Dammam,Electronics,Retail,1,385.27,289.28
+2025-05-17,Riyadh,Home & Living,Retail,3,444.31,275.99
+2025-05-27,Makkah,Electronics,Retail,2,961.45,643.22
+2025-05-25,Dammam,Accessories,Retail,1,69.68,37.55
+2025-06-18,Makkah,Home & Living,Online,8,1238.66,670.52
+2025-06-21,Dammam,Accessories,Retail,5,303.1,209.15
+2025-06-19,Makkah,Home & Living,Retail,6,1002.16,556.0
+2025-06-27,Makkah,Home & Living,Retail,9,1506.56,935.03
+2025-06-12,Jeddah,Electronics,Online,10,4489.81,2524.48
+2025-06-18,Jeddah,Home & Living,Online,11,1732.46,1275.45
+2025-06-10,Makkah,Office,Online,12,1365.67,842.92
+2025-06-17,Riyadh,Accessories,Retail,6,388.91,282.07
+2025-06-10,Riyadh,Electronics,Online,15,6735.46,5065.81
+2025-06-15,Dammam,Home & Living,Retail,2,347.91,239.88
+2025-06-07,Jeddah,Office,Retail,5,593.45,369.83
+2025-06-21,Makkah,Office,Retail,13,1496.49,933.16
+2025-06-26,Dammam,Electronics,Online,12,5363.25,3060.79
+2025-06-16,Jeddah,Accessories,Retail,6,345.1,192.95
+2025-06-19,Jeddah,Home & Living,Retail,7,1073.22,593.46
+2025-06-01,Dammam,Home & Living,Retail,10,1790.63,1021.77
+2025-06-27,Makkah,Accessories,Retail,9,609.57,346.9
+2025-06-28,Riyadh,Office,Online,1,99.1,54.72
+2025-06-25,Riyadh,Home & Living,Online,3,481.87,330.92
+2025-06-23,Riyadh,Home & Living,Retail,2,314.76,221.23
+2025-06-22,Makkah,Electronics,Online,14,6953.03,4349.45
+2025-06-24,Jeddah,Office,Online,6,603.01,414.4
+2025-06-26,Riyadh,Home & Living,Online,7,1101.68,688.72
+2025-06-27,Jeddah,Electronics,Online,4,1667.91,1228.22
+2025-06-10,Dammam,Home & Living,Online,3,492.68,260.81
+2025-06-01,Jeddah,Electronics,Retail,5,2060.03,1216.91
+2025-06-07,Dammam,Office,Retail,10,1041.93,580.24
+2025-06-24,Riyadh,Electronics,Online,14,6874.02,4976.06
+2025-06-05,Makkah,Home & Living,Online,6,892.21,628.3
+2025-06-24,Dammam,Office,Retail,6,743.9,501.7
+2025-07-15,Riyadh,Accessories,Online,4,276.93,208.38
+2025-07-19,Riyadh,Home & Living,Retail,10,1575.11,1001.54
+2025-07-07,Jeddah,Accessories,Online,5,302.7,162.05
+2025-07-23,Jeddah,Office,Online,3,339.22,186.51
+2025-07-03,Dammam,Home & Living,Online,5,789.87,438.96
+2025-07-05,Riyadh,Electronics,Online,5,2036.39,1193.84
+2025-07-28,Riyadh,Accessories,Online,3,206.08,147.81
+2025-07-08,Dammam,Accessories,Online,5,314.99,193.43
+2025-07-10,Jeddah,Electronics,Online,9,4076.35,2130.37
+2025-07-11,Jeddah,Electronics,Online,4,1869.27,1365.58
+2025-07-27,Makkah,Electronics,Online,15,6205.29,3516.61
+2025-07-05,Jeddah,Office,Online,6,743.3,401.29
+2025-07-22,Jeddah,Accessories,Retail,13,887.52,621.73
+2025-07-14,Riyadh,Office,Retail,16,1793.5,1329.39
+2025-07-06,Makkah,Office,Online,5,583.45,395.48
+2025-07-16,Makkah,Accessories,Retail,6,439.41,232.54
+2025-07-08,Jeddah,Accessories,Online,16,991.37,683.52
+2025-07-24,Dammam,Home & Living,Retail,4,632.1,342.74
+2025-07-24,Makkah,Electronics,Online,10,4108.37,2448.78
+2025-07-18,Jeddah,Home & Living,Online,15,2406.33,1667.48
+2025-07-08,Dammam,Home & Living,Retail,10,1559.79,1092.43
+2025-07-14,Dammam,Home & Living,Online,7,1349.01,1014.94
+2025-07-13,Jeddah,Home & Living,Online,10,1676.48,904.5
+2025-07-05,Makkah,Home & Living,Retail,14,2603.31,1523.0
+2025-07-21,Makkah,Office,Retail,2,232.91,128.2
+2025-07-17,Riyadh,Home & Living,Retail,2,354.44,222.19
+2025-07-12,Makkah,Electronics,Retail,16,7770.69,4155.16
+2025-07-26,Dammam,Home & Living,Online,9,1419.95,827.01
+2025-07-24,Riyadh,Electronics,Retail,12,4863.07,2773.33
+2025-07-15,Jeddah,Office,Online,13,1559.37,1007.91
+2025-08-26,Jeddah,Electronics,Retail,10,5116.86,3401.37
+2025-08-26,Riyadh,Electronics,Online,12,5171.49,2885.54
+2025-08-01,Jeddah,Electronics,Online,13,5969.37,3514.59
+2025-08-09,Jeddah,Electronics,Online,4,2053.14,1422.44
+2025-08-17,Jeddah,Electronics,Retail,10,4688.51,3375.78
+2025-08-13,Dammam,Home & Living,Online,16,2549.06,1560.13
+2025-08-14,Makkah,Electronics,Retail,14,6697.79,4331.74
+2025-08-26,Jeddah,Electronics,Retail,7,3478.48,2474.99
+2025-08-28,Makkah,Electronics,Retail,15,7525.29,4628.78
+2025-08-27,Riyadh,Accessories,Online,11,749.16,505.32
+2025-08-24,Riyadh,Accessories,Retail,9,648.1,407.47
+2025-08-06,Jeddah,Office,Retail,3,335.32,195.44
+2025-08-18,Dammam,Home & Living,Online,6,1130.91,621.29
+2025-08-09,Riyadh,Electronics,Online,2,894.52,568.51
+2025-08-04,Dammam,Accessories,Online,3,201.35,143.16
+2025-08-16,Makkah,Electronics,Retail,5,2047.65,1144.64
+2025-08-09,Dammam,Accessories,Online,2,147.38,83.58
+2025-08-17,Makkah,Home & Living,Retail,9,1721.53,1097.5
+2025-08-09,Dammam,Electronics,Retail,11,5582.08,4262.51
+2025-08-21,Dammam,Office,Retail,10,1200.83,841.52
+2025-08-10,Jeddah,Home & Living,Online,9,1544.73,999.13
+2025-08-15,Jeddah,Home & Living,Retail,3,583.26,355.12
+2025-08-13,Dammam,Office,Retail,2,219.07,133.0
+2025-08-26,Riyadh,Office,Online,15,1823.86,1304.04
+2025-08-01,Dammam,Electronics,Online,8,3759.91,2593.14
+2025-08-10,Dammam,Accessories,Retail,4,299.23,170.12
+2025-08-09,Jeddah,Home & Living,Online,1,170.33,117.84
+2025-08-26,Jeddah,Home & Living,Retail,15,2889.91,1647.44
+2025-08-27,Jeddah,Accessories,Retail,11,660.75,386.74
+2025-08-08,Dammam,Electronics,Retail,6,2878.88,1593.25
+2025-09-03,Dammam,Electronics,Online,9,4387.62,3353.19
+2025-09-15,Jeddah,Home & Living,Online,3,533.31,347.82
+2025-09-04,Jeddah,Office,Online,3,316.76,240.6
+2025-09-27,Riyadh,Office,Retail,12,1292.57,990.7
+2025-09-05,Dammam,Home & Living,Online,9,1650.42,1043.81
+2025-09-28,Makkah,Accessories,Online,8,557.84,339.02
+2025-09-26,Makkah,Accessories,Online,8,571.7,331.9
+2025-09-11,Dammam,Home & Living,Retail,3,538.07,319.39
+2025-09-08,Makkah,Electronics,Retail,10,4777.04,2581.28
+2025-09-05,Makkah,Electronics,Retail,6,3159.26,1965.64
+2025-09-05,Makkah,Accessories,Online,6,427.96,285.22
+2025-09-06,Dammam,Home & Living,Retail,11,2089.95,1098.29
+2025-09-04,Riyadh,Office,Retail,2,233.47,143.07
+2025-09-04,Dammam,Electronics,Retail,8,4094.31,2872.66
+2025-09-10,Riyadh,Home & Living,Online,6,1191.86,812.26
+2025-09-09,Riyadh,Accessories,Retail,7,475.99,310.35
+2025-09-16,Makkah,Office,Online,8,934.37,684.77
+2025-09-11,Jeddah,Accessories,Online,6,447.32,301.52
+2025-09-20,Riyadh,Home & Living,Online,8,1478.98,993.6
+2025-09-16,Jeddah,Office,Retail,1,123.69,92.33
+2025-09-15,Riyadh,Electronics,Retail,11,4924.15,2958.9
+2025-09-19,Riyadh,Home & Living,Online,16,3149.03,1871.34
+2025-09-01,Riyadh,Home & Living,Online,4,734.37,496.41
+2025-09-07,Dammam,Office,Online,5,655.28,411.49
+2025-09-13,Dammam,Office,Retail,14,1812.5,1333.49
+2025-09-27,Riyadh,Office,Online,11,1384.88,1053.34
+2025-09-09,Riyadh,Electronics,Online,10,4605.25,3301.24
+2025-09-07,Jeddah,Home & Living,Online,13,2247.18,1403.15
+2025-09-12,Jeddah,Home & Living,Online,12,2273.97,1419.6
+2025-09-18,Makkah,Home & Living,Retail,9,1425.48,839.42
+2025-10-07,Makkah,Accessories,Online,10,676.55,519.9
+2025-10-24,Jeddah,Accessories,Retail,4,273.86,181.54
+2025-10-26,Riyadh,Office,Online,11,1458.4,1015.98
+2025-10-24,Jeddah,Office,Online,10,1054.74,768.17
+2025-10-23,Dammam,Electronics,Retail,9,3832.73,2148.65
+2025-10-13,Jeddah,Accessories,Online,5,313.15,219.75
+2025-10-17,Dammam,Accessories,Retail,10,691.33,463.03
+2025-10-05,Riyadh,Accessories,Online,2,135.18,103.89
+2025-10-15,Makkah,Office,Online,13,1624.02,1019.22
+2025-10-18,Makkah,Office,Retail,2,227.43,173.87
+2025-10-05,Riyadh,Electronics,Online,12,6318.11,4529.05
+2025-10-26,Jeddah,Home & Living,Online,6,1135.63,641.53
+2025-10-08,Jeddah,Home & Living,Retail,16,2702.18,1645.12
+2025-10-03,Makkah,Office,Retail,12,1557.38,1070.02
+2025-10-28,Jeddah,Accessories,Retail,14,1009.0,742.3
+2025-10-05,Makkah,Office,Online,13,1498.61,787.73
+2025-10-28,Riyadh,Home & Living,Online,6,990.04,716.96
+2025-10-17,Makkah,Office,Online,13,1391.35,1055.66
+2025-10-09,Dammam,Accessories,Online,6,409.3,266.29
+2025-10-02,Riyadh,Accessories,Retail,13,890.97,620.18
+2025-10-15,Riyadh,Accessories,Online,13,879.27,519.37
+2025-10-04,Makkah,Office,Online,3,342.48,239.18
+2025-10-03,Makkah,Home & Living,Online,14,2354.99,1696.69
+2025-10-19,Riyadh,Electronics,Retail,14,7320.49,3820.09
+2025-10-12,Jeddah,Accessories,Online,3,200.95,128.07
+2025-10-11,Riyadh,Office,Online,11,1465.45,831.54
+2025-10-24,Dammam,Home & Living,Online,15,2434.98,1358.72
+2025-10-02,Riyadh,Office,Retail,6,688.64,495.36
+2025-10-17,Makkah,Office,Retail,11,1315.3,762.55
+2025-10-18,Riyadh,Electronics,Online,16,6877.66,3584.47
+2025-11-20,Riyadh,Electronics,Online,8,3535.6,2359.78
+2025-11-03,Riyadh,Electronics,Online,9,4692.76,3356.51
+2025-11-07,Dammam,Office,Retail,16,1995.89,1385.05
+2025-11-25,Riyadh,Electronics,Online,3,1450.47,1067.67
+2025-11-25,Riyadh,Home & Living,Retail,9,1711.75,959.55
+2025-11-24,Jeddah,Accessories,Retail,4,280.37,199.76
+2025-11-28,Riyadh,Accessories,Retail,14,876.16,611.6
+2025-11-06,Riyadh,Accessories,Online,4,290.18,190.8
+2025-11-27,Dammam,Office,Online,13,1732.64,1156.21
+2025-11-05,Riyadh,Office,Online,5,677.98,353.75
+2025-11-01,Riyadh,Home & Living,Retail,1,200.46,104.82
+2025-11-01,Dammam,Office,Online,15,1942.27,1343.67
+2025-11-18,Makkah,Accessories,Online,15,1030.03,621.94
+2025-11-10,Jeddah,Office,Retail,7,872.96,580.29
+2025-11-28,Jeddah,Home & Living,Retail,1,199.54,133.91
+2025-11-21,Riyadh,Office,Online,2,235.85,144.72
+2025-11-08,Dammam,Accessories,Retail,1,68.95,45.32
+2025-11-24,Dammam,Office,Retail,11,1435.64,837.58
+2025-11-27,Jeddah,Office,Retail,13,1463.0,966.23
+2025-11-11,Jeddah,Electronics,Online,7,3491.88,2579.43
+2025-11-22,Jeddah,Accessories,Retail,10,736.5,559.16
+2025-11-19,Riyadh,Accessories,Online,8,610.69,407.87
+2025-11-02,Riyadh,Office,Retail,3,343.92,182.83
+2025-11-27,Makkah,Accessories,Retail,10,657.27,375.15
+2025-11-23,Makkah,Accessories,Online,13,906.36,625.87
+2025-11-15,Jeddah,Office,Retail,9,1172.85,690.42
+2025-11-04,Jeddah,Home & Living,Online,3,568.77,387.65
+2025-11-23,Riyadh,Accessories,Online,15,1092.09,610.01
+2025-11-01,Jeddah,Office,Retail,1,120.25,89.18
+2025-11-26,Makkah,Office,Online,13,1394.39,939.46
+2025-12-19,Riyadh,Office,Retail,7,956.78,580.24
+2025-12-09,Jeddah,Home & Living,Retail,2,401.15,230.13
+2025-12-12,Makkah,Office,Retail,2,254.48,168.73
+2025-12-05,Riyadh,Home & Living,Online,9,1754.46,1245.27
+2025-12-17,Jeddah,Home & Living,Online,2,377.59,229.52
+2025-12-03,Riyadh,Home & Living,Retail,8,1649.04,947.92
+2025-12-12,Riyadh,Electronics,Retail,14,6613.0,4305.71
+2025-12-10,Dammam,Office,Online,15,1639.5,1093.1
+2025-12-26,Dammam,Office,Online,2,219.65,154.08
+2025-12-10,Makkah,Electronics,Retail,1,514.86,273.49
+2025-12-09,Makkah,Accessories,Online,9,682.42,421.02
+2025-12-09,Dammam,Home & Living,Online,9,1587.44,990.7
+2025-12-13,Riyadh,Home & Living,Retail,8,1369.15,793.54
+2025-12-02,Makkah,Accessories,Retail,1,69.97,51.42
+2025-12-12,Jeddah,Home & Living,Retail,11,1881.47,1276.1
+2025-12-10,Riyadh,Home & Living,Online,13,2292.69,1272.47
+2025-12-15,Riyadh,Accessories,Online,16,1218.29,877.85
+2025-12-21,Riyadh,Accessories,Online,3,208.65,137.76
+2025-12-19,Jeddah,Accessories,Retail,7,467.62,298.8
+2025-12-20,Dammam,Electronics,Retail,15,6797.02,4819.59
+2025-12-19,Makkah,Electronics,Retail,5,2466.84,1843.83
+2025-12-21,Jeddah,Office,Online,3,389.03,234.04
+2025-12-22,Riyadh,Electronics,Retail,14,6540.96,4534.29
+2025-12-27,Dammam,Electronics,Retail,12,6371.94,4103.95
+2025-12-13,Jeddah,Accessories,Retail,3,194.76,117.99
+2025-12-07,Dammam,Home & Living,Online,8,1626.12,1204.95
+2025-12-20,Dammam,Office,Online,4,471.48,302.03
+2025-12-15,Jeddah,Office,Online,10,1374.13,934.14
+2025-12-07,Dammam,Electronics,Retail,10,4678.16,3109.49
+2025-12-17,Riyadh,Accessories,Retail,8,593.26,420.04

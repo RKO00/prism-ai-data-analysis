@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Prism — AI Data Analysis</title><link rel="stylesheet" href="/assets/style.css"></head>
+<body>
+<header class="topbar"><div class="brand"><span class="brand-icon"><i></i><i></i><i></i></span>prism<span class="brand-dot">.</span><small>Analytics</small></div><nav><a href="#overview">Overview</a><a href="#data">Dataset</a><a href="/docs" target="_blank" rel="noopener">API ↗</a></nav><div class="header-end"><span class="status"><i id="statusdot"></i><span id="status">Connecting</span></span></div></header>
+<main id="overview">
+<section class="heading"><div><div class="dataset-line"><span class="dataset-dot"></span><span id="datasetname">demo_sales.csv</span><span id="demo" class="demo">Demo data</span></div><h1>Performance overview</h1><p>Explore your data, compare groups, and turn metrics into decisions.</p></div><div class="heading-actions"><button id="reset" class="secondary">Load demo</button><button id="upload" class="primary">↑ Import data</button><input id="file" type="file" accept=".csv,.xlsx" hidden></div></section>
+<div id="notice" role="status" hidden></div>
+<section class="filters" aria-label="Analysis settings">
+  <label>Measure<select id="metric"></select></label><label>Aggregation<select id="aggregation"><option value="sum">Sum</option><option value="mean">Average</option><option value="count">Row count</option></select></label><label>Group by<select id="group"></select></label><label>Filter field<select id="filter"></select></label><label>Filter value<select id="filtervalue" disabled><option value="">All values</option></select></label>
+  <button id="export" class="secondary" disabled>↓ Export CSV</button>
+</section>
+<section class="kpis">
+  <article class="kpi hero-kpi"><span id="metriclabel">Total revenue</span><strong id="overall">—</strong><small id="metricnote">Current selection</small></article>
+  <article class="kpi"><span>Records analyzed</span><strong id="rows">—</strong><small id="valid">Valid measure values</small></article>
+  <article class="kpi"><span>Average value</span><strong id="average">—</strong><small>Per valid record</small></article>
+  <article class="kpi"><span>Highest value</span><strong id="maximum">—</strong><small>Per valid record</small></article>
+</section>
+<div class="workspace-grid">
+<section class="chart-panel panel"><div class="panel-heading"><div><h2 id="charttitle">Performance by month</h2><p id="chartsubtitle">Computed from the active dataset</p></div><div class="chart-controls"><button id="chartmode" class="mini" type="button">Switch to bars</button></div></div><div class="chart-legend"><span></span><strong id="legend">Revenue</strong><small id="shown"></small></div><div class="chart-wrap"><canvas id="chart" role="img" aria-label="Group values chart"></canvas></div><div id="groupvalues" class="group-list"></div></section>
+<section class="ai-panel panel"><div class="panel-heading ai-heading"><div class="ai-icon">✦</div><div><h2>AI analyst</h2><p>Interpret computed results</p></div></div><div id="airesult" class="ai-result"><h3>What's driving performance?</h3><p>Ask Prism to explain the active metrics, compare groups, or suggest next steps.</p><button class="suggest" data-question="Summarize the strongest and weakest groups, and suggest practical next steps.">Summarize performance ↗</button><button class="suggest" data-question="حلل النتائج الحالية باللغة العربية وقدم توصيات عملية دون اختلاق أرقام.">حلل النتائج بالعربية ↗</button></div><form id="aiform"><label class="ai-model">Model<select id="provider"><option value="ollama">Ollama · Local</option><option value="openrouter">OpenRouter · Cloud</option><option value="auto">Local → Cloud</option></select></label><label id="consentlabel" class="consent" hidden><input id="consent" type="checkbox"> Send aggregates and group labels to the cloud</label><textarea id="question" maxlength="1000" rows="2" dir="auto" placeholder="Ask about the current analysis…" required></textarea><button id="ask" class="primary" type="submit">Generate insight <span>↗</span></button><button id="report" type="button" class="report" disabled>↓ Export insight</button></form></section>
+</div>
+<section id="data" class="data-grid"><article class="panel data-panel"><div class="panel-heading"><div><h2>Dataset preview</h2><p>First 12 original rows · not filtered</p></div><span id="shape" class="smalltag"></span></div><div class="table-wrap"><table id="table"></table></div></article><article class="panel quality-panel"><div class="panel-heading"><div><h2>Data quality</h2><p>Full dataset inspection</p></div></div><div class="quality-summary"><div><span>Missing cells</span><strong id="missing">—</strong></div><div><span>Duplicate rows</span><strong id="duplicates">—</strong></div></div><div id="quality" class="quality-list"></div></article></section>
+<footer>Prism · Local-first analytics workspace <span>AI interpretations should be verified against the computed metrics.</span></footer>
+</main><script src="/assets/app.js"></script>
+</body></html>
